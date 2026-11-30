@@ -20,7 +20,7 @@ A few ideas:
 
 ![Page settings](../../../assets/playbooks/en/42-paginas-instellingen.jpg)
 
-You write a page in the same editor as a [letter](../artikelen/). Above is my ['About' page](https://lettership.pfauth.com/over), with a short introduction and a few quotes from readers.
+You write a page in the same editor as a [letter](../brieven/). Above is my ['About' page](https://lettership.pfauth.com/over), with a short introduction and a few quotes from readers.
 
 Via **Page settings** you choose:
 

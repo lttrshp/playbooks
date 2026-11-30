@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import sitemap from '@astrojs/sitemap';
 import remarkObsidianCallouts from './src/plugins/remark-obsidian-callouts.mjs';
 
 const base = (process.env.SITE_BASE || '/').replace(/\/?$/, '/');
@@ -21,6 +22,12 @@ export default defineConfig({
     service: { entrypoint: './src/plugins/image-service.mjs' },
   },
   integrations: [
+    // Starlight adds this itself unless it is already present; adding it here
+    // lets the redirect pages for moved playbooks stay out of the sitemap.
+    sitemap({
+      i18n: { defaultLocale: 'root', locales: { root: 'nl', en: 'en' } },
+      filter: (page) => !/\/(en\/)?artikelen\/$/.test(new URL(page).pathname),
+    }),
     starlight({
       title: 'Lettership Playbooks',
       defaultLocale: 'root',
@@ -58,7 +65,7 @@ export default defineConfig({
             { slug: 'instellingen/embed' },
           ],
         },
-        { slug: 'artikelen' },
+        { slug: 'brieven' },
         { slug: 'leescijfers' },
         { slug: 'likes' },
         { slug: 'paginas' },
