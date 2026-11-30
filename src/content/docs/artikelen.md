@@ -62,12 +62,12 @@ Rechts in de werkbalk staat **Invoegen**. Daaronder vind je audio, fragmenten va
 
 ![Abonneerblok](../../assets/playbooks/38-blok-subscribe-cta.jpg)
 
-Kies **Invoegen › Abonneerblok**. Het Abonneerblok zet een aanmeldformulier in je brief. **Je moet er altijd vanuit gaan dat mensen je nieuwsbrief online lezen terwijl ze nog geen lid zijn**, omdat iemand ze de link stuurde. Met dit blok breng je ze op het idee. Zet er bij **Introtekst** een korte, persoonlijke tekst bij.
+Kies **Invoegen › Abonneerblok**. Het Abonneerblok zet een aanmeldformulier in je brief. **Je moet er altijd vanuit gaan dat mensen je nieuwsbrief online lezen terwijl ze nog geen lid zijn**, omdat iemand ze de link stuurde. Met dit blok breng je ze op het idee. Zet er bij **Tekst boven het formulier** een korte, persoonlijke tekst bij. Er staat al een standaardtekst ("Wil je deze brieven ook ontvangen? Abonneer je op" en dan de naam van je publicatie). Leeg laten kan niet.
 
 Wil je die tekst later aanpassen? Kies dan opnieuw **Invoegen › Abonneerblok**. Staat er al een Abonneerblok in je brief, dan zie je een vinkje achter die optie. Het venster opent met je huidige tekst, en met **Opslaan** pas je het blok aan.
 
-> [!note] In de mail
-> In de mail zelf wordt alleen die tekst getoond. Het formulier staat op de webversie.
+> [!note] Alleen in de webversie
+> Het Abonneerblok is alleen te zien in de webversie van je brief, voor lezers die nog niet geabonneerd zijn. In de mail staat het niet, en een abonnee die op je site is ingelogd ziet het ook niet.
 
 Zo opent mijn septembereditie op de site:
 
@@ -86,7 +86,7 @@ Een knop kan ook een mail openen: kies bij **Link** dan **E-mail** in plaats van
 - **Voetnoot** (in de werkbalk) is voor dingen die te ver voeren om in de tekst zelf te noemen, maar die je wel wilt meegeven. Ze verschijnen onderaan de brief.
 - **Afbeelding toevoegen** (in de werkbalk), met een onderschrift dat in mail en op web wordt getoond. Omdat nieuwsbrieven zo persoonlijk zijn, gebruik ik vaak foto's die ik zelf heb gemaakt.
 - **Invoegen › Audio:** upload een eigen geluidsfragment (MP3, M4A of WAV, tot 30 MB), met als je wilt een bijschrift. Op je site speelt het fragment direct af. In de mail staat een knop **Beluister het fragment**, die naar het fragment op je site leidt, want mailprogramma's kunnen geen audio afspelen.
-- **Invoegen › YouTube-video, Spotify, SoundCloud of Instagram-post:** plak de link en het fragment staat in je brief.
+- **Invoegen › YouTube-video, Spotify, SoundCloud of Instagram-post:** plak de link en het fragment staat in je brief. In de mail staat bij YouTube en Spotify een voorvertoning met een afspeelknop, die naar het fragment leidt.
 - **Invoegen › Scheidingslijn** en **Tabel:** een lijn tussen twee delen van je brief, of een tabel.
 
 Zo ziet dat er in de editor uit, met een SoundCloud-fragment en een knop:

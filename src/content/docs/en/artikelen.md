@@ -62,12 +62,12 @@ On the right of the toolbar is **Insert**. It holds audio, embeds from YouTube, 
 
 ![Subscribe form block](../../../assets/playbooks/en/38-blok-subscribe-cta.jpg)
 
-Choose **Insert › Subscribe form**. The Subscribe form puts a sign-up form in your letter. **You should always assume people are reading your newsletter online without being a member yet**, because someone sent them the link. This block gives them the idea. Add a short, personal text under **Tagline**.
+Choose **Insert › Subscribe form**. The Subscribe form puts a sign-up form in your letter. **You should always assume people are reading your newsletter online without being a member yet**, because someone sent them the link. This block gives them the idea. Add a short, personal text under **Text above the form**. A default text is already there ("Want these in your inbox too? Subscribe to" followed by the name of your publication). You can't leave it empty.
 
 Want to change that text later? Choose **Insert › Subscribe form** again. If your letter already has a Subscribe form, that option shows a check mark. The dialog opens with your current text, and **Save** updates the block.
 
-> [!note] In the email
-> In the email itself only that text is shown. The form appears in the web version.
+> [!note] Web version only
+> The Subscribe form is only shown in the web version of your letter, to readers who aren't subscribed yet. It isn't in the email, and a subscriber who is signed in on your site doesn't see it either.
 
 This is how my September edition opens on the site:
 
@@ -86,7 +86,7 @@ A button can also open an email: under **Link**, choose **Email** instead of **W
 - **Footnote** (in the toolbar) is for things that go too far to mention in the text itself, but that you still want to pass on. They appear at the bottom of the letter.
 - **Image** (in the toolbar) adds a picture, with a caption that is shown in email and on the web. Because newsletters are so personal, I often use photos I took myself.
 - **Insert › Audio:** upload your own audio clip (MP3, M4A or WAV, up to 30 MB), with a caption if you like. On your site the clip plays right away. The email shows a **Listen to the clip** button that leads to the clip on your site, because email clients can't play audio.
-- **Insert › YouTube video, Spotify, SoundCloud or Instagram post:** paste the link and the embed sits in your letter.
+- **Insert › YouTube video, Spotify, SoundCloud or Instagram post:** paste the link and the embed sits in your letter. In the email, YouTube and Spotify show a preview with a play button that leads to the embed.
 - **Insert › Divider** and **Table:** a line between two parts of your letter, or a table.
 
 This is what it looks like in the editor, with a SoundCloud embed and a button:

@@ -19,15 +19,15 @@ Er zijn vier velden.
 > [!caution] Gebruik transparante PNG's
 > Mailprogramma's kunnen geen SVG tonen.
 
-- **Hoofdlogo (woordmerk):** een breed, horizontaal logo voor de kop van je mails en van je site. Minstens 1280 pixels breed.
-- **Voetlogo (monogram):** een vierkant beeldmerk. In je mails staat het in het colofon onderaan, op je site in het blok rechtsboven, boven de knop Abonneer.
-- **De twee varianten voor lichte achtergronden** heb je alleen nodig als je een donkere achtergrond hebt gekozen voor je site. Dan staat daar waarschijnlijk een licht logo op, en dat werkt niet in je mails, want die hebben altijd een lichte achtergrond. Upload hier dan een versie van je logo die goed werkt op licht.
+- **Woordmerk:** een breed, horizontaal logo dat bovenaan je site en je mails staat. Minstens 1280 pixels breed.
+- **Beeldmerk:** een vierkant logo of een portret. Op je site staat het in het blok rechtsboven, boven de knop Abonneer, en in je mails onderaan.
+- **Woordmerk voor lichte achtergronden** en **Beeldmerk voor lichte achtergronden** heb je alleen nodig als je een donkere achtergrond hebt gekozen voor je site. Dan staat daar waarschijnlijk een licht logo op, en dat werkt niet in je mails, want die hebben altijd een lichte achtergrond. Upload hier dan een versie van je logo die goed werkt op licht.
 
 ## Social links
 
 ![Instellingen huisstijl social](../../../assets/playbooks/13-instellingen-huisstijl-social.jpg)
 
-Daaronder: je social links (X, Instagram, LinkedIn). Die staan helemaal onderaan elke mail en op je Lettership, zodat mensen je elders ook kunnen volgen. Ze leiden niet af van de aanmeldknop.
+Daaronder, bij **Sociale media**: je social links (X, Bluesky, Instagram en LinkedIn). Vul je gebruikersnaam in of plak de link naar je profiel. Ze staan helemaal onderaan elke mail en op je Lettership, zodat mensen je elders ook kunnen volgen. Ze leiden niet af van de aanmeldknop.
 
 > [!tip] Inschrijvers boven volgers
 > Het allerbelangrijkste blijft dat mensen zich inschrijven, want in tegenstelling tot een volger op X, Instagram of LinkedIn ben je eigenaar van dat e-mailadres en kun je het meenemen naar elk ander platform.

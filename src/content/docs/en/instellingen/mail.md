@@ -7,6 +7,7 @@ description: The standing texts around every edition, the welcome email and the 
 > - The **sender name** is the name readers see in their inbox. By default that's the name of your publication.
 > - The **opening text** reintroduces you in every edition and links to your Lettership.
 > - A **postal address** is required by law. If you leave it empty, we show Lettership's.
+> - Under **Likes** you switch likes on and write the sentence that asks your readers for a like.
 > - The **confirmation email**: short and focused.
 > - The **welcome email** is your most important edition: get it right once, and it helps every new reader after that.
 
@@ -41,6 +42,17 @@ It sounds odd, but with every newsletter you have to assume **people have forgot
 
 > [!caution] Preferably not your home address
 > For privacy reasons I wouldn't put your home address in.
+
+## Likes
+
+![Settings, mail, likes](../../../../assets/playbooks/en/54-instellingen-mail-waardering.jpg)
+
+This is where you manage the likes under your letters.
+
+- **Ask readers for likes:** switch this on and the email of every letter gets a like button, and under the letter on your site you can see how many readers liked it.
+- **Like invitation:** the sentence above the like button in the email. Asking readers directly earns noticeably more likes.
+
+How likes work for your readers, and why we built them this way, is in the [Likes](../../likes/) guide.
 
 ## Confirmation email
 

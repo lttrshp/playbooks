@@ -19,15 +19,15 @@ There are four fields.
 > [!caution] Use transparent PNGs
 > Email clients can't display SVG.
 
-- **Header logo (wordmark):** a wide, horizontal logo for the top of your emails and your site. At least 1280 pixels wide.
-- **Footer logo (monogram):** a square mark. In your emails it sits in the colophon at the bottom; on your site it's in the box at the top right, above the Subscribe button.
-- **The two variants for light backgrounds** are only needed if you've chosen a dark background for your site. Then you probably have a light logo on it, and that won't work in your emails, because those always have a light background. In that case, upload a version of your logo that works well on light.
+- **Wordmark:** a wide, horizontal logo shown at the top of your site and your emails. At least 1280 pixels wide.
+- **Icon:** a square logo or a portrait. On your site it's in the box at the top right, above the Subscribe button, and in your emails it sits at the bottom.
+- **Wordmark for light backgrounds** and **Icon for light backgrounds** are only needed if you've chosen a dark background for your site. Then you probably have a light logo on it, and that won't work in your emails, because those always have a light background. In that case, upload a version of your logo that works well on light.
 
 ## Social links
 
 ![Settings, branding, social links](../../../../assets/playbooks/en/13-instellingen-huisstijl-social.jpg)
 
-Below that: your social links (X, Instagram, LinkedIn). They appear at the very bottom of every email and on your Lettership, so people can follow you elsewhere too. They don't distract from the subscribe button.
+Below that, under **Social media**: your social links (X, Bluesky, Instagram and LinkedIn). Enter your username or paste the link to your profile. They appear at the very bottom of every email and on your Lettership, so people can follow you elsewhere too. They don't distract from the subscribe button.
 
 > [!tip] Subscribers over followers
 > The most important thing remains that people subscribe, because unlike a follower on X, Instagram or LinkedIn, you own that email address and can take it to any other platform.

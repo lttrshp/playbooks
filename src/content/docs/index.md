@@ -30,7 +30,10 @@ Je logt in via [lettership.com/writer](https://lettership.com/writer). Op het da
 **Instellingen** is waar je de inrichting van je Lettership regelt. Elk tabblad heeft een eigen gids: [Profiel](instellingen/profiel/), [Huisstijl](instellingen/huisstijl/), [Vormgeving](instellingen/vormgeving/), [Mail](instellingen/mail/) en [Embed](instellingen/embed/).
 
 > [!note] Meerdere publicaties
-> Schrijf je voor meer dan één Lettership, dan wissel je linksboven. Elke publicatie heeft eigen instellingen, brieven en pagina's.
+> Schrijf je voor meer dan één Lettership, dan wissel je linksboven, onder het Lettership-logo. Elke publicatie staat er met haar eigen icoon en heeft eigen instellingen, brieven en pagina's.
+
+> [!note] Je lezers kunnen inloggen
+> Op je site staat een link **Inloggen**. Lezers die inloggen beheren zelf hun account en hun abonnementen, en vinden op lettership.com de brieven van alle Letterships die ze volgen.
 
 ## Wat mis je nog?
 

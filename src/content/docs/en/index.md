@@ -30,7 +30,10 @@ You log in at [lettership.com/writer](https://lettership.com/writer). The dashbo
 **Settings** is where you arrange how your Lettership looks and behaves. Each tab has its own guide: [Profile](instellingen/profiel/), [Branding](instellingen/huisstijl/), [Design](instellingen/vormgeving/), [Mail](instellingen/mail/) and [Embed](instellingen/embed/).
 
 > [!note] More than one publication
-> If you write for more than one Lettership, you switch at the top left. Each publication has its own settings, letters and pages.
+> If you write for more than one Lettership, you switch at the top left, below the Lettership logo. Each publication is listed with its own icon and has its own settings, letters and pages.
+
+> [!note] Your readers can sign in
+> Your site has a sign-in link. Readers who sign in manage their own account and subscriptions, and find the letters of every Lettership they follow on lettership.com.
 
 ## What are you missing?
 

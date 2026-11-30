@@ -7,6 +7,7 @@ description: De vaste teksten rond elke editie, de welkomstmail en de bevestigin
 > - De **afzendernaam** is de naam die lezers in hun inbox zien. Standaard is dat de naam van je publicatie.
 > - De **openingstekst** stelt je elke editie opnieuw voor en linkt naar je Lettership.
 > - Een **postadres** is wettelijk verplicht. Vul je niets in, dan tonen we dat van Lettership.
+> - Onder **Waardering** zet je likes aan en schrijf je de zin waarmee je lezers om een like vraagt.
 > - De **bevestigingsmail**: kort en doelgericht.
 > - De **welkomstmail** is je belangrijkste editie: één keer goed maken, daarna helpt hij elke nieuwe lezer.
 
@@ -41,6 +42,17 @@ Het klinkt gek, maar je moet er bij elke nieuwsbrief vanuit gaan dat **mensen ve
 
 > [!caution] Liever niet je thuisadres
 > Ik zou om privacyoverwegingen je thuisadres er niet neerzetten.
+
+## Waardering
+
+![Instellingen mail waardering](../../../assets/playbooks/54-instellingen-mail-waardering.jpg)
+
+Hier regel je de likes onder je brieven.
+
+- **Vraag lezers om waardering:** zet je deze schakelaar aan, dan komt er een like-knop in de mail van elke brief en staat onder de brief op je site hoeveel lezers hem waardeerden.
+- **Uitnodiging om te liken:** de zin boven de like-knop in de mail. Als je het je lezers direct vraagt, krijg je merkbaar meer likes.
+
+Hoe likes voor je lezers werken en waarom we ze zo hebben gemaakt, lees je in de gids [Likes](../../likes/).
 
 ## Bevestigingsmail
 

@@ -13,6 +13,6 @@ Bij elke verzonden brief staat in het overzicht een knop **Leescijfers**. Dezelf
 - een lijst van de links waar mensen op klikten.
 
 > [!caution] Het openpercentage is een bovengrens
-> Sommige mailprogramma's openen berichten automatisch.
+> Sommige mail-apps openen mails automatisch, dus het echte aantal ligt waarschijnlijk iets lager. Dat staat ook onder het percentage in je dashboard.
 
 Mijn ervaring: je publiek heeft vaste gewoontes, die cijfers verschillen van editie tot editie niet zo veel. **De kliklijst is het interessantst**, daar zie je waar je lezers echt op aanslaan. De rest bekijk ik eigenlijk nooit, uit vrees dat ik naar de mond van mijn publiek ga schrijven.

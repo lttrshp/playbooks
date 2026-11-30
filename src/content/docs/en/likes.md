@@ -3,26 +3,24 @@ title: Likes
 description: Readers let you know with one click that they appreciated your letter, and then pass it on.
 ---
 
-> [!note] Still in pilot
-> Likes are currently switched on for a small group of publications. They'll be available to everyone soon. Want to try them already? Let [me](mailto:ernst-jan@lettership.com) know.
-
 > [!tip] In short
 > - Under every letter we ask your readers **explicitly** for a like. That works far better than a button tucked away in a footer.
 > - After a like, Lettership asks your reader to **pass your letter on personally** to someone who would appreciate it too.
 > - Under your letter on your site you can see how often it was liked, with buttons below it to pass it on.
+> - You switch likes on or off at **Settings › Mail**, under **Likes**. That's also where you write your own invitation.
 
 ## Why we built likes this way
 
 From conversations with writers I know how important it is that you **feel read right away**. If you hit send and hear nothing back, it can feel as if you're writing only for yourself. I want you to get appreciation for your letters when you send them via Lettership.
 
-That's why every letter ends with this text: "Did you enjoy reading this letter? Let < your name > know:"
+That's why every letter ends with an invitation and a like button, for example: "Did you enjoy reading this letter? Let < your name > know:". You write that sentence yourself.
 
 > [!example] It works
 > A writer who moved over from Substack noticed that likes on Lettership are about **three times as high** as on Substack. My explanation: there's a clear call to action in the email, and we present it as "let the author know", whereas on Substack it's just a button in the footer. That writer also finds it "really encouraging".
 
 ### Why so simple?
 
-This is deliberately the smallest version that works. Readers don't have a Lettership account yet, so under your letter there's only a counter, without names or profile pictures, and readers can't like on the page itself yet. If it works, we'll build it out.
+This is deliberately the smallest version that works. Under your letter there's only a counter, without names or profile pictures, and liking happens through the button in the email, not on the page itself yet. If it works, we'll build it out.
 
 ### Why pass it on instead of sharing on social media?
 
@@ -46,8 +44,16 @@ The share buttons are also under every letter on your site, not only on the than
 
 We only send the title and the link, no text on your reader's behalf.
 
-## How to switch it on
+## How to set it up
 
-You don't switch likes on yourself: we do that for you. Let [me](mailto:ernst-jan@lettership.com) know and we'll switch them on for your publication. An **invitation** with a default text that includes your name then appears at the bottom of every letter.
+Likes are now available to everyone. Go to **[Settings › Mail](../instellingen/mail/)** and scroll to **Likes**.
 
-You can't edit that text in your dashboard yourself. If you'd like your own invitation, send us the text and we'll put it in.
+![Settings, mail, likes](../../../assets/playbooks/en/54-instellingen-mail-waardering.jpg)
+
+- **Ask readers for likes:** this switch turns likes on or off. When it's on, the email of every letter gets a like button, and under the letter on your site you can see how many readers liked it.
+- **Like invitation:** the sentence above the like button in the email. Write it in your own words. Asking readers directly earns noticeably more likes.
+
+Then click **Save**.
+
+> [!example] How I do it
+> My invitation, translated from Dutch: "Did you think this was a good piece? Click the thumbs-up below. I always enjoy seeing who's reading along with pleasure."
