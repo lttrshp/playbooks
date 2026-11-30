@@ -23,7 +23,7 @@ Na het lezen van deze gidsen weet je hoe je een brief verstuurt en hoe je van je
 
 Je logt in via [lettership.com/writer](https://lettership.com/writer). Op het dashboard zie je hoeveel abonnees je hebt, en met **Bekijk je site** rechtsboven open je je eigen Lettership-pagina. Links in het menu staan de onderdelen, en voor elk onderdeel is er een gids:
 
-**[Brieven](artikelen/)** zijn de edities van je publicatie. Op Lettership verstuur je brieven: je schrijft ze hier, verstuurt ze naar je abonnees en ze komen ook online te staan op je eigen Lettership-pagina.
+**[Brieven](brieven/)** zijn de edities van je publicatie. Op Lettership verstuur je brieven: je schrijft ze hier, verstuurt ze naar je abonnees en ze komen ook online te staan op je eigen Lettership-pagina.
 
 **[Pagina's](paginas/)** zijn losse, vaste pagina's zoals een 'Over mij' of 'Contact'. Een pagina gaat niet als mail naar je abonnees en verschijnt ook niet tussen je brieven in het archief. Je gebruikt ze voor informatie met een langere houdbaarheidsdatum dan een losse brief. Ik heb bijvoorbeeld [een pagina](https://lettership.pfauth.com/over) waarop ik mezelf voorstel en uitleg waarom ik brieven schrijf.
 

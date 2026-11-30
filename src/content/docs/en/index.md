@@ -23,7 +23,7 @@ After reading these guides you'll know how to send a letter and how to make your
 
 You log in at [lettership.com/writer](https://lettership.com/writer). The dashboard shows how many subscribers you have, and **Visit your site** at the top right opens your own Lettership page. The menu on the left lists the sections, and each section has its own guide:
 
-**[Letters](artikelen/)** are the editions of your publication. On Lettership you send letters: you write them here, send them to your subscribers and they also appear online on your own Lettership page.
+**[Letters](brieven/)** are the editions of your publication. On Lettership you send letters: you write them here, send them to your subscribers and they also appear online on your own Lettership page.
 
 **[Pages](paginas/)** are standalone, fixed pages such as an 'About me' or 'Contact'. A page is not emailed to your subscribers and doesn't appear among your letters in the archive. You use them for information with a longer shelf life than a single letter. I have [a page](https://lettership.pfauth.com/over), for example, where I introduce myself and explain why I write letters.
 

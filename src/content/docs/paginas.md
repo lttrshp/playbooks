@@ -20,7 +20,7 @@ Een paar ideeën:
 
 ![Paginas instellingen](../../assets/playbooks/42-paginas-instellingen.jpg)
 
-Een pagina schrijf je in dezelfde editor als een [brief](../artikelen/). Hierboven mijn ['Over'-pagina](https://lettership.pfauth.com/over), met een korte introductie en een paar citaten van lezers.
+Een pagina schrijf je in dezelfde editor als een [brief](../brieven/). Hierboven mijn ['Over'-pagina](https://lettership.pfauth.com/over), met een korte introductie en een paar citaten van lezers.
 
 Via **Pagina-instellingen** kies je:
 
