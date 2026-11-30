@@ -4,13 +4,13 @@ description: Logos and social links for your emails and your site.
 ---
 
 > [!tip] In short
-> - A logo is a nice bonus, not a requirement. **Don't postpone your first newsletters until your logo is done.**
+> - A logo is a nice bonus, not a requirement. **Don't postpone your first letters until your logo is done.**
 > - Use **transparent PNGs**.
 > - Your **social links** appear at the bottom of every email and on your site.
 
 ![Settings, branding, logos](../../../../assets/playbooks/en/12-instellingen-huisstijl-logos.jpg)
 
-Go to **Settings › Branding**. A logo is a nice bonus. It makes your newsletter stand out more and gives your Lettership a face of its own. A nicely designed Lettership immediately signals that the sender takes it seriously. Look at [*Kapitale Kanttekeningen*](https://miloubrand.lettership.com) by Milou Brand, for example, with its own logo and a clear visual line.
+Go to **Settings › Branding**. A logo is a nice bonus. It makes your publication stand out more and gives your Lettership a face of its own. A nicely designed Lettership immediately signals that the sender takes it seriously. Look at [*Kapitale Kanttekeningen*](https://miloubrand.lettership.com) by Milou Brand, for example, with its own logo and a clear visual line.
 
 ## Logos
 

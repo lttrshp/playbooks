@@ -4,13 +4,13 @@ description: Logo's en social links voor je mails en je site.
 ---
 
 > [!tip] In het kort
-> - Een logo is een leuke bonus, geen voorwaarde. **Stel je eerste nieuwsbrieven niet uit tot je logo gemaakt is.**
+> - Een logo is een leuke bonus, geen voorwaarde. **Stel je eerste brieven niet uit tot je logo gemaakt is.**
 > - Gebruik **transparante PNG's**.
 > - Je **social links** staan onderaan elke mail en op je site.
 
 ![Instellingen huisstijl logos](../../../assets/playbooks/12-instellingen-huisstijl-logos.jpg)
 
-Ga naar **Instellingen › Huisstijl**. Een logo is een leuke bonus. Het zorgt ervoor dat je nieuwsbrief meer opvalt en je geeft je Lettership er een eigen smoel mee. Een mooi opgemaakte Lettership straalt meteen uit dat de verzender het serieus neemt. Kijk bijvoorbeeld naar [*Kapitale Kanttekeningen*](https://miloubrand.lettership.com) van Milou Brand, met een eigen logo en een duidelijke beeldlijn.
+Ga naar **Instellingen › Huisstijl**. Een logo is een leuke bonus. Het zorgt ervoor dat je publicatie meer opvalt en je geeft je Lettership er een eigen smoel mee. Een mooi opgemaakte Lettership straalt meteen uit dat de verzender het serieus neemt. Kijk bijvoorbeeld naar [*Kapitale Kanttekeningen*](https://miloubrand.lettership.com) van Milou Brand, met een eigen logo en een duidelijke beeldlijn.
 
 ## Logo's
 

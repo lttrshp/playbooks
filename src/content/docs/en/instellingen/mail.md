@@ -11,22 +11,22 @@ description: The standing texts around every edition, the welcome email and the 
 > - The **confirmation email**: short and focused.
 > - The **welcome email** is your most important edition: get it right once, and it helps every new reader after that.
 
-Go to **Settings › Mail**. Okay, this is an important screen. It holds the texts that surround every newsletter, and the two emails every new reader gets first.
+Go to **Settings › Mail**. Okay, this is an important screen. It holds the texts that surround every letter, and the two emails every new reader gets first.
 
 ![Settings, mail](../../../../assets/playbooks/en/19-instellingen-mail.jpg)
 
 ## Sender name
 
-At the top is the **Sender name** field: the name readers see as the sender in their inbox. Leave it blank and we use the name of your publication. For most newsletters that works best, because readers recognise your email by the name of your publication. If you're better known than your newsletter, enter your own name.
+At the top is the **Sender name** field: the name readers see as the sender in their inbox. Leave it blank and we use the name of your publication. For most publications that works best, because readers recognise your email by the name of your publication. If you're better known than your publication, enter your own name.
 
 > [!tip] Keep it short
 > Most inboxes only show about 25 characters. Longer names get cut off.
 
 ## Opening text
 
-It sounds odd, but with every newsletter you have to assume **people have forgotten they subscribed to you**. Especially if they started following you through a recommendation. The opening text helps with that: it's where you introduce yourself anew every time, above the title of your edition. Who you are again and what you do.
+It sounds odd, but with every letter you have to assume **people have forgotten they subscribed to you**. Especially if they started following you through a recommendation. The opening text helps with that: it's where you introduce yourself anew every time, above the title of your edition. Who you are again and what you do.
 
-**Also put a link to your Lettership in it**, so people can subscribe there. Your readers will forward good newsletters, and when their friends open that email, they immediately see where they can subscribe too.
+**Also put a link to your Lettership in it**, so people can subscribe there. Your readers will forward good letters, and when their friends open that email, they immediately see where they can subscribe too.
 
 > [!example] How I do it
 > My opening text ends with: "Not a member yet? Join more than 32,000 others: sign up here."
@@ -38,7 +38,7 @@ It sounds odd, but with every newsletter you have to assume **people have forgot
 
 ## Postal address
 
-**By law, every newsletter you send has to contain a postal address.** You can put your business address here if you have one. If you leave it empty, we show Lettership's address.
+**By law, every letter you send has to contain a postal address.** You can put your business address here if you have one. If you leave it empty, we show Lettership's address.
 
 > [!caution] Preferably not your home address
 > For privacy reasons I wouldn't put your home address in.
@@ -58,7 +58,7 @@ How likes work for your readers, and why we built them this way, is in the [Like
 
 ![Settings, mail, confirmation email](../../../../assets/playbooks/en/21-instellingen-mail-bevestigingsmail.jpg)
 
-The confirmation email is an administrative thing we have to do to prevent spam bots from subscribing to your newsletter, or someone entering somebody else's email address. **Someone only becomes a subscriber after clicking the button in this email.**
+The confirmation email is an administrative thing we have to do to prevent spam bots from subscribing to your publication, or someone entering somebody else's email address. **Someone only becomes a subscriber after clicking the button in this email.**
 
 You can use our default text, but you can also choose your own words, because it's the first moment of contact with your reader in their inbox. **Keep it short and focused.** All that matters is that they confirm their subscription.
 
@@ -71,14 +71,14 @@ You can use our default text, but you can also choose your own words, because it
 
 **Your welcome email is your most important edition.** People have just subscribed and are completely open to hearing more from you. So use this email to:
 
-- introduce yourself and the newsletter a bit more extensively;
+- introduce yourself and your publication a bit more extensively;
 - stress what they'll get out of it;
 - share some of your best work already: editions you're proud of, or a book you've written.
 
 That way they can read something of yours straight away and you strengthen the fledgling bond that's just begun. It's something you make once, and it helps every new reader after that.
 
 > [!example] How I do it
-> My welcome email is called "Welcome, here are your first 10 tips" and contains ten recommendations from old editions. I also ask people to send me a short email about why they subscribed to my newsletter. I find that instructive.
+> My welcome email is called "Welcome, here are your first 10 tips" and contains ten recommendations from old editions. I also ask people to send me a short email about why they subscribed to my publication. I find that instructive.
 
 Here's how to set it up:
 

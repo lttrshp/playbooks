@@ -3,13 +3,13 @@ title: Letters
 description: Writing, formatting and sending a letter.
 ---
 
-Letters are the editions of your newsletter. You write them in the dashboard and **send them as an email** to your subscribers. They also appear online on your own Lettership page, in your archive.
+Letters are the editions of your publication. You write them in the dashboard and **send them as an email** to your subscribers. They also appear online on your own Lettership page, in your archive.
 
 > [!tip] In short
-> - The **title** is your subject line: the most important line of text in your entire newsletter.
-> - The **Subscribe form** and the **Button** help your newsletter grow. You'll find them under **Insert**.
+> - The **title** is your subject line: the most important line of text in your entire letter.
+> - The **Subscribe form** and the **Button** help your publication grow. You'll find them under **Insert**.
 > - **Continue doesn't send anything yet.** You first get a preview, a test email and a choice: send now, schedule, or put it on your site only.
-> - Choose a **fixed rhythm**. It's the sum of your newsletters that counts.
+> - Choose a **fixed rhythm**. It's the sum of your letters that counts.
 
 ## The overview
 
@@ -37,7 +37,7 @@ Above your text is the toolbar. From left to right:
 
 ### Title
 
-The title is the subject line of your email and **the most important line of text in your entire newsletter**. Really think about this one. Because the purpose of a subject line is not to inform the reader, but to make people pick your email out of all those emails to read.
+The title is the subject line of your email and **the most important line of text in your entire letter**. Really think about this one. Because the purpose of a subject line is not to inform the reader, but to make people pick your email out of all those emails to read.
 
 > [!caution] No clickbait
 > Do make sure you live up to the expectation the subject line raises, otherwise it's clickbait.
@@ -52,9 +52,9 @@ The subtitle is visible after the subject in many email clients. Use it to expla
 - **Address readers directly**, as if you're telling them a good story in the pub.
 - **If you don't know something, ask them.** You'll almost always get an answer. Did someone say something valuable? Thank them by name in the next edition.
 
-## Blocks that help your newsletter grow
+## Blocks that help your publication grow
 
-On the right of the toolbar is **Insert**. It holds audio, embeds from YouTube, Spotify, SoundCloud and Instagram, a divider, a table, and the two blocks that help your newsletter grow: the **Subscribe form** and the **Button**.
+On the right of the toolbar is **Insert**. It holds audio, embeds from YouTube, Spotify, SoundCloud and Instagram, a divider, a table, and the two blocks that help your publication grow: the **Subscribe form** and the **Button**.
 
 ![The Insert menu in the editor](../../../assets/playbooks/en/31c-artikelen-editor-invoegen.jpg)
 
@@ -62,7 +62,7 @@ On the right of the toolbar is **Insert**. It holds audio, embeds from YouTube, 
 
 ![Subscribe form block](../../../assets/playbooks/en/38-blok-subscribe-cta.jpg)
 
-Choose **Insert › Subscribe form**. The Subscribe form puts a sign-up form in your letter. **You should always assume people are reading your newsletter online without being a member yet**, because someone sent them the link. This block gives them the idea. Add a short, personal text under **Text above the form**. A default text is already there ("Want these in your inbox too? Subscribe to" followed by the name of your publication). You can't leave it empty.
+Choose **Insert › Subscribe form**. The Subscribe form puts a sign-up form in your letter. **You should always assume people are reading your letter online without being a member yet**, because someone sent them the link. This block gives them the idea. Add a short, personal text under **Text above the form**. A default text is already there ("Want these in your inbox too? Subscribe to" followed by the name of your publication). You can't leave it empty.
 
 Want to change that text later? Choose **Insert › Subscribe form** again. If your letter already has a Subscribe form, that option shows a check mark. The dialog opens with your current text, and **Save** updates the block.
 
@@ -84,7 +84,7 @@ A button can also open an email: under **Link**, choose **Email** instead of **W
 ### And also
 
 - **Footnote** (in the toolbar) is for things that go too far to mention in the text itself, but that you still want to pass on. They appear at the bottom of the letter.
-- **Image** (in the toolbar) adds a picture, with a caption that is shown in email and on the web. Because newsletters are so personal, I often use photos I took myself.
+- **Image** (in the toolbar) adds a picture, with a caption that is shown in email and on the web. Because letters are so personal, I often use photos I took myself.
 - **Insert › Audio:** upload your own audio clip (MP3, M4A or WAV, up to 30 MB), with a caption if you like. On your site the clip plays right away. The email shows a **Listen to the clip** button that leads to the clip on your site, because email clients can't play audio.
 - **Insert › YouTube video, Spotify, SoundCloud or Instagram post:** paste the link and the embed sits in your letter. In the email, YouTube and Spotify show a preview with a play button that leads to the embed.
 - **Insert › Divider** and **Table:** a line between two parts of your letter, or a table.
@@ -122,7 +122,7 @@ Below the preview is the **Send test email** button, and below that you choose h
 
 ### Send test email
 
-Sends the edition to yourself, with [Test] in front of the subject. **I do this with every newsletter:**
+Sends the edition to yourself, with [Test] in front of the subject. **I do this with every letter:**
 
 - I click all the links.
 - I check whether the subject comes across well and isn't too long.
@@ -145,9 +145,9 @@ Then click **Publish**.
 
 - **Weekly** is ideal; that's the fastest way to build a bond.
 - **Every other week** works too, if you can't manage weekly.
-- **Monthly** works as well. One of my newsletters is monthly, because I think it's more important that it's doable for me than that readers hear from me every week.
+- **Monthly** works as well. One of my publications is monthly, because I think it's more important that it's doable for me than that readers hear from me every week.
 
-Such a rhythm also keeps you honest. Occasional newsletters are fine, but then it all comes down to your discipline, and your readers don't know what to expect. **It's the sum of your newsletters that counts, not the individual editions.**
+Such a rhythm also keeps you honest. Occasional letters are fine, but then it all comes down to your discipline, and your readers don't know what to expect. **It's the sum of your letters that counts, not the individual editions.**
 
 > [!note] Your emails go out gradually
 > After sending, your emails go out gradually, as with every provider. With a large list that can take a while, and with your first edition after a move it goes extra carefully, because we protect our sending reputation.

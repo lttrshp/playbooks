@@ -3,7 +3,7 @@ title: Pages
 description: Standing pages such as 'About me' or a page for your book.
 ---
 
-Pages are standalone, fixed pages such as an 'About me' or 'Contact'. A page is not emailed to your subscribers and doesn't appear among your letters in the archive. You use them for information with a longer shelf life than a single newsletter. I have [a page](https://lettership.pfauth.com/over), for example, where I introduce myself and explain why I write a newsletter.
+Pages are standalone, fixed pages such as an 'About me' or 'Contact'. A page is not emailed to your subscribers and doesn't appear among your letters in the archive. You use them for information with a longer shelf life than a single letter. I have [a page](https://lettership.pfauth.com/over), for example, where I introduce myself and explain why I write letters.
 
 ![Pages overview](../../../assets/playbooks/en/40-paginas-overzicht.jpg)
 
@@ -11,7 +11,7 @@ A few ideas:
 
 - **Who you are.** I would always make a page explaining who you are and what you stand for.
 - **Your book or show.** If you have one, make a separate page for it.
-- **An overview.** You can use a page to organise your newsletter: if you publish restaurant reviews, link to all the restaurants you've covered on one page.
+- **An overview.** You can use a page to organise your publication: if you publish restaurant reviews, link to all the restaurants you've covered on one page.
 
 > [!note] Note
 > A page is never emailed to your subscribers.

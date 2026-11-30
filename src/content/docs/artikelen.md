@@ -3,13 +3,13 @@ title: Brieven
 description: Een brief schrijven, opmaken en versturen.
 ---
 
-Brieven zijn de edities van je nieuwsbrief. Je schrijft ze in het dashboard en **verstuurt ze als mail** naar je abonnees. Daarnaast komen ze online te staan op je eigen Lettership-pagina, in je archief.
+Brieven zijn de edities van je publicatie. Je schrijft ze in het dashboard en **verstuurt ze als mail** naar je abonnees. Daarnaast komen ze online te staan op je eigen Lettership-pagina, in je archief.
 
 > [!tip] In het kort
-> - De **titel** is je onderwerpregel: het belangrijkste regeltje tekst van je hele nieuwsbrief.
-> - Het **Abonneerblok** en de **Knop** laten je nieuwsbrief groeien. Je vindt ze onder **Invoegen**.
+> - De **titel** is je onderwerpregel: het belangrijkste regeltje tekst van je hele brief.
+> - Het **Abonneerblok** en de **Knop** laten je publicatie groeien. Je vindt ze onder **Invoegen**.
 > - **Doorgaan verstuurt nog niets.** Je krijgt eerst een voorvertoning, een testmail en de keuze: nu versturen, inplannen of alleen op je site zetten.
-> - Kies een **vast ritme**. Het gaat om de som van je nieuwsbrieven.
+> - Kies een **vast ritme**. Het gaat om de som van je brieven.
 
 ## Het overzicht
 
@@ -37,7 +37,7 @@ Boven je tekst staat de werkbalk. Van links naar rechts:
 
 ### Titel
 
-De titel is het onderwerp van je mail en **het belangrijkste regeltje tekst van je hele nieuwsbrief**. Denk hier echt over na. Want een onderwerpregel heeft niet als doel de lezer te informeren, maar ervoor te zorgen dat mensen tussen al die mailtjes jouw mailtje uitkiezen om te lezen.
+De titel is het onderwerp van je mail en **het belangrijkste regeltje tekst van je hele brief**. Denk hier echt over na. Want een onderwerpregel heeft niet als doel de lezer te informeren, maar ervoor te zorgen dat mensen tussen al die mailtjes jouw mailtje uitkiezen om te lezen.
 
 > [!caution] Geen clickbait
 > Zorg wel dat je de verwachting die de onderwerpregel wekt waarmaakt, want anders is het clickbait.
@@ -52,9 +52,9 @@ De ondertitel is in veel mailprogramma's zichtbaar na het onderwerp. Daar licht 
 - **Spreek lezers direct aan**, alsof je ze een goed verhaal vertelt in de kroeg.
 - **Als je iets niet weet, vraag het ze.** Vrijwel altijd krijg je antwoord. Zegt iemand iets waardevols? Bedank diegene dan bij naam in de volgende editie.
 
-## Blokken die je nieuwsbrief laten groeien
+## Blokken die je publicatie laten groeien
 
-Rechts in de werkbalk staat **Invoegen**. Daaronder vind je audio, fragmenten van YouTube, Spotify, SoundCloud en Instagram, een scheidingslijn, een tabel, en de twee blokken die je nieuwsbrief laten groeien: het **Abonneerblok** en de **Knop**.
+Rechts in de werkbalk staat **Invoegen**. Daaronder vind je audio, fragmenten van YouTube, Spotify, SoundCloud en Instagram, een scheidingslijn, een tabel, en de twee blokken die je publicatie laten groeien: het **Abonneerblok** en de **Knop**.
 
 ![Het menu Invoegen in de editor](../../assets/playbooks/31c-artikelen-editor-invoegen.jpg)
 
@@ -62,7 +62,7 @@ Rechts in de werkbalk staat **Invoegen**. Daaronder vind je audio, fragmenten va
 
 ![Abonneerblok](../../assets/playbooks/38-blok-subscribe-cta.jpg)
 
-Kies **Invoegen › Abonneerblok**. Het Abonneerblok zet een aanmeldformulier in je brief. **Je moet er altijd vanuit gaan dat mensen je nieuwsbrief online lezen terwijl ze nog geen lid zijn**, omdat iemand ze de link stuurde. Met dit blok breng je ze op het idee. Zet er bij **Tekst boven het formulier** een korte, persoonlijke tekst bij. Er staat al een standaardtekst ("Wil je deze brieven ook ontvangen? Abonneer je op" en dan de naam van je publicatie). Leeg laten kan niet.
+Kies **Invoegen › Abonneerblok**. Het Abonneerblok zet een aanmeldformulier in je brief. **Je moet er altijd vanuit gaan dat mensen je brief online lezen terwijl ze nog geen lid zijn**, omdat iemand ze de link stuurde. Met dit blok breng je ze op het idee. Zet er bij **Tekst boven het formulier** een korte, persoonlijke tekst bij. Er staat al een standaardtekst ("Wil je deze brieven ook ontvangen? Abonneer je op" en dan de naam van je publicatie). Leeg laten kan niet.
 
 Wil je die tekst later aanpassen? Kies dan opnieuw **Invoegen › Abonneerblok**. Staat er al een Abonneerblok in je brief, dan zie je een vinkje achter die optie. Het venster opent met je huidige tekst, en met **Opslaan** pas je het blok aan.
 
@@ -84,7 +84,7 @@ Een knop kan ook een mail openen: kies bij **Link** dan **E-mail** in plaats van
 ### En verder
 
 - **Voetnoot** (in de werkbalk) is voor dingen die te ver voeren om in de tekst zelf te noemen, maar die je wel wilt meegeven. Ze verschijnen onderaan de brief.
-- **Afbeelding toevoegen** (in de werkbalk), met een onderschrift dat in mail en op web wordt getoond. Omdat nieuwsbrieven zo persoonlijk zijn, gebruik ik vaak foto's die ik zelf heb gemaakt.
+- **Afbeelding toevoegen** (in de werkbalk), met een onderschrift dat in mail en op web wordt getoond. Omdat brieven zo persoonlijk zijn, gebruik ik vaak foto's die ik zelf heb gemaakt.
 - **Invoegen › Audio:** upload een eigen geluidsfragment (MP3, M4A of WAV, tot 30 MB), met als je wilt een bijschrift. Op je site speelt het fragment direct af. In de mail staat een knop **Beluister het fragment**, die naar het fragment op je site leidt, want mailprogramma's kunnen geen audio afspelen.
 - **Invoegen › YouTube-video, Spotify, SoundCloud of Instagram-post:** plak de link en het fragment staat in je brief. In de mail staat bij YouTube en Spotify een voorvertoning met een afspeelknop, die naar het fragment leidt.
 - **Invoegen › Scheidingslijn** en **Tabel:** een lijn tussen twee delen van je brief, of een tabel.
@@ -122,7 +122,7 @@ Onder de voorvertoning staat de knop **Testmail versturen**, en daaronder kies j
 
 ### Testmail versturen
 
-Stuurt de editie naar jezelf, met [Test] voor het onderwerp. **Ik doe dit bij elke nieuwsbrief:**
+Stuurt de editie naar jezelf, met [Test] voor het onderwerp. **Ik doe dit bij elke brief:**
 
 - Ik klik op alle linkjes.
 - Ik kijk of het onderwerp goed overkomt en niet te lang is.
@@ -145,9 +145,9 @@ Met **Inplannen** verstuur je op een vaste dag en tijd. **Kies een vast ritme da
 
 - **Wekelijks** is ideaal, dan bouw je het snelst een band op.
 - **Om de week** kan ook, als je wekelijks niet redt.
-- **Maandelijks** kan ook. Eén van mijn nieuwsbrieven is maandelijks, omdat ik het belangrijker vind dat het haalbaar is voor mij dan dat lezers elke week van me horen.
+- **Maandelijks** kan ook. Eén van mijn publicaties is maandelijks, omdat ik het belangrijker vind dat het haalbaar is voor mij dan dat lezers elke week van me horen.
 
-Zo'n ritme is ook een stok achter de deur voor jezelf. Incidentele nieuwsbrieven zijn prima, maar dan komt het allemaal op je discipline aan, en je lezers weten niet wat ze kunnen verwachten. **Het gaat om de som van je nieuwsbrieven, niet om losstaande edities.**
+Zo'n ritme is ook een stok achter de deur voor jezelf. Incidentele brieven zijn prima, maar dan komt het allemaal op je discipline aan, en je lezers weten niet wat ze kunnen verwachten. **Het gaat om de som van je brieven, niet om losstaande edities.**
 
 > [!note] Je mails gaan geleidelijk uit
 > Na het versturen gaan je mails geleidelijk uit, zoals bij elke provider. Bij een grote lijst kan dat even duren, en bij je eerste editie na een verhuizing gaat het extra voorzichtig, omdat we onze verzendreputatie beschermen.

@@ -17,7 +17,7 @@ Ga naar **Instellingen › Profiel**. Onderaan staat het veld **Beschrijving**. 
 ### Wat goed werkt
 
 - **Geef aan waarom je een autoriteit bent** of wat je als schrijver speciaal maakt. Er schrijven zoveel mensen online, dus het is belangrijk om uit te leggen wat jouw teksten bijzonder maken. Beetje ongemakkelijk, weet ik, maar het helpt echt. Gebruik social proof als dat kan.
-- **Leg uit wat de lezer kan verwachten** en wat hij eraan heeft. Kies een genre en maak dat duidelijk: is je nieuwsbrief een publiek moodboard, een verzameling goede links, een openbaar dagboek, de shownotes van je podcast?
+- **Leg uit wat de lezer kan verwachten** en wat hij eraan heeft. Kies een genre en maak dat duidelijk: is je publicatie een publiek moodboard, een verzameling goede links, een openbaar dagboek, de shownotes van je podcast?
 - **Maak expliciet dat ze zich moeten inschrijven.** Mensen bekijken alles met halve aandacht, omdat er zo veel om aandacht vraagt. Dus je moet altijd alle gewenste acties van lezers uitspellen.
 
 > [!example] Zo doe ik het
@@ -36,7 +36,7 @@ Op dezelfde pagina staan nog een paar velden.
 
 ### Naam
 
-Kies een aansprekende naam voor je nieuwsbrief. **Liever niet alleen je eigen naam** (tenzij je beroemd bent), want dan abonneren zich alleen mensen die je al kennen. Zie je nieuwsbrief als een merk. Denk aan:
+Kies een aansprekende naam voor je publicatie. **Liever niet alleen je eigen naam** (tenzij je beroemd bent), want dan abonneren zich alleen mensen die je al kennen. Zie je publicatie als een merk. Denk aan:
 
 - *In Therapie* van Lena Bril
 - *I Like to Watch* van serie-recensent Anke Meijer
@@ -52,6 +52,6 @@ De klok van je publicatie. Bepaalt de datums die lezers op je mails zien en de t
 
 ### Stuur reacties door naar
 
-Lezers antwoorden op je nieuwsbrief met de reply-knop in hun mailprogramma, en die antwoorden zie alleen jij. Ik vind alle tips en aardige reacties een verrijking van mijn leven.
+Lezers antwoorden op je brieven met de reply-knop in hun mailprogramma, en die antwoorden zie alleen jij. Ik vind alle tips en aardige reacties een verrijking van mijn leven.
 
 **Voor de meeste auteurs kan dit veld gewoon leeg blijven:** dan komen de reacties binnen op het adres waarmee je bent ingelogd op Lettership. Ontvang je ze liever in een andere inbox, dan vul je hier dat adres in. Stuurt een lezer een bijlage mee, dan komt die ook bij je aan.

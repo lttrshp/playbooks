@@ -3,7 +3,7 @@ title: Pagina's
 description: Vaste pagina's zoals 'Over mij' of een pagina voor je boek.
 ---
 
-Pagina's zijn losse, vaste pagina's zoals een 'Over mij' of 'Contact'. Een pagina gaat niet als mail naar je abonnees en verschijnt ook niet tussen je brieven in het archief. Je gebruikt ze voor informatie met een langere houdbaarheidsdatum dan een losse nieuwsbrief. Ik heb bijvoorbeeld [een pagina](https://lettership.pfauth.com/over) waarop ik mezelf voorstel en uitleg waarom ik een nieuwsbrief schrijf.
+Pagina's zijn losse, vaste pagina's zoals een 'Over mij' of 'Contact'. Een pagina gaat niet als mail naar je abonnees en verschijnt ook niet tussen je brieven in het archief. Je gebruikt ze voor informatie met een langere houdbaarheidsdatum dan een losse brief. Ik heb bijvoorbeeld [een pagina](https://lettership.pfauth.com/over) waarop ik mezelf voorstel en uitleg waarom ik brieven schrijf.
 
 ![Paginas overzicht](../../assets/playbooks/40-paginas-overzicht.jpg)
 
@@ -11,7 +11,7 @@ Een paar ideeën:
 
 - **Wie je bent.** Ik zou altijd een pagina maken waarop je uitlegt wie je bent en waar je voor gaat.
 - **Je boek of voorstelling.** Heb je er een, maak daar dan een aparte pagina voor.
-- **Een overzicht.** Je kunt een pagina gebruiken om je nieuwsbrief te organiseren: plaats je restaurantrecensies, dan link je op één pagina alle restaurants die je hebt besproken.
+- **Een overzicht.** Je kunt een pagina gebruiken om je publicatie te organiseren: plaats je restaurantrecensies, dan link je op één pagina alle restaurants die je hebt besproken.
 
 > [!note] Let op
 > Een pagina gaat nooit als mail naar je abonnees.
