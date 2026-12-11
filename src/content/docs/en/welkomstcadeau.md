@@ -25,6 +25,12 @@ Looking back, I see four reasons:
 - **It looked good.** Design studio Momkai designed the worksheet, easy to print, with the questions as cards.
 - **It really was a gift.** I shared something I use myself every year, and presented it that way in my email: "I have a little gift for you." That made subscribing feel like receiving something.
 
+This year I'm doing it again, and now entirely through Lettership. On [intentioneelleven.nl/reflectievragen](https://intentioneelleven.nl/reflectievragen/) there's the Lettership sign-up form. Whoever subscribes there gets the worksheet straight away in my welcome email. My existing readers got a letter about it.
+
+![The page for the reflection questions, with the Lettership sign-up form](../../../assets/playbooks/63-welkomstcadeau-landingspagina.jpg)
+
+![The beginning of my welcome email, with the welcome gift at the top](../../../assets/playbooks/64-welkomstcadeau-welkomstmail.jpg)
+
 ## The example: Monique van Loon's Christmas recipes
 
 In her publication *[Mensen van het goede leven](https://moniquevanloon.lettership.com)* (People of the good life), Monique van Loon writes letters about food, restaurants and whatever else makes life delicious. In December 2026 she made an e-book: *Kook dit met kerst (en alles komt goed)* (Cook this at Christmas, and all will be well), with her best tips and more than thirty recipes to build your own Christmas menu from.
