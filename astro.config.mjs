@@ -69,6 +69,11 @@ export default defineConfig({
         { slug: 'leescijfers' },
         { slug: 'likes' },
         { slug: 'paginas' },
+        {
+          label: 'Je Lettership laten groeien',
+          translations: { en: 'Growing your Lettership' },
+          items: [{ slug: 'welkomstcadeau' }],
+        },
       ],
       tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 3 },
       lastUpdated: false,
