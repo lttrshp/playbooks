@@ -25,6 +25,12 @@ Achteraf zie ik vier redenen:
 - **Het zag er goed uit.** Designbureau Momkai ontwierp het werkblad, goed printbaar, met de vragen als kaarten.
 - **Het was echt een cadeau.** Ik deelde iets wat ik zelf elk jaar gebruik, en bracht het ook zo in mijn mail: "Ik heb namelijk een cadeautje voor je." Daardoor voelde inschrijven als iets krijgen.
 
+Dit jaar doe ik het opnieuw, en nu helemaal via Lettership. Op [intentioneelleven.nl/reflectievragen](https://intentioneelleven.nl/reflectievragen/) staat het inschrijfformulier van Lettership. Wie zich daar inschrijft, krijgt het werkblad meteen in mijn welkomstmail. Mijn bestaande lezers kregen er een brief over.
+
+![De pagina voor de reflectievragen, met het inschrijfformulier van Lettership](../../assets/playbooks/63-welkomstcadeau-landingspagina.jpg)
+
+![Het begin van mijn welkomstmail, met het welkomstcadeau bovenaan](../../assets/playbooks/64-welkomstcadeau-welkomstmail.jpg)
+
 ## Het voorbeeld: kerstrecepten van Monique van Loon
 
 Monique van Loon schrijft in haar publicatie *[Mensen van het goede leven](https://moniquevanloon.lettership.com)* brieven over eten, restaurants en wat het leven verder lekker maakt. In december 2026 maakte ze een e-book: *Kook dit met kerst (en alles komt goed)*, met haar beste tips en ruim dertig recepten om een eigen kerstmenu uit samen te stellen.
