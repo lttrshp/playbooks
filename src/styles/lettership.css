@@ -303,6 +303,29 @@ header.header {
   background: currentColor;
 }
 
+/* Checklists (`- [ ]`): the checkbox takes the bullet's place */
+.sl-markdown-content li.task-list-item {
+  padding-left: 30px;
+}
+.sl-markdown-content li.task-list-item::before {
+  content: none;
+}
+.sl-markdown-content li.task-list-item > input[type="checkbox"] {
+  appearance: none;
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  width: 1em;
+  height: 1em;
+  margin: 0;
+  border: 1.5px solid var(--ls-plum);
+  border-radius: 3px;
+  background: var(--ls-surface);
+}
+.sl-markdown-content li.task-list-item > input[type="checkbox"]:checked {
+  background: var(--ls-plum);
+}
+
 /* Screenshots: the plum card's cut corners, on a hairline */
 .sl-markdown-content img {
   display: block;
