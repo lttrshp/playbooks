@@ -1,10 +1,10 @@
 ---
 title: Groeien met een welkomstcadeau
-description: Een goed getimed welkomstcadeau geeft je volgers op sociale media een reden om zich in te schrijven op je nieuwsbrief. Met de kerstcampagne van Monique van Loon als voorbeeld.
+description: Een goed getimed welkomstcadeau geeft je volgers op sociale media een reden om zich in te schrijven op je publicatie. Met de kerstcampagne van Monique van Loon als voorbeeld.
 ---
 
 > [!tip] In het kort
-> - Je volgers op sociale media zijn relaties waar je geen eigenaar van bent. Wie zich inschrijft op je nieuwsbrief, bereik je rechtstreeks.
+> - Je volgers op sociale media zijn relaties waar je geen eigenaar van bent. Wie zich inschrijft op je publicatie, bereik je rechtstreeks.
 > - Een **goed getimed welkomstcadeau** geeft mensen een reden om die stap te zetten: iets wat ze precies op dat moment goed kunnen gebruiken, zoals kerstrecepten in december.
 > - Het cadeau zit in je **[welkomstmail](../instellingen/mail/#welkomstmail)**. Wie zich inschrijft, krijgt het vanzelf.
 > - Deel overal de link naar je Lettership, of naar een eigen pagina met het **[inschrijfformulier](../instellingen/embed/)**. Nooit de downloadlink zelf.
@@ -12,7 +12,7 @@ description: Een goed getimed welkomstcadeau geeft je volgers op sociale media e
 
 ## Waarom een welkomstcadeau
 
-Een van de grootste uitdagingen voor een schrijver is om volgers op Instagram, TikTok of LinkedIn te laten overstappen naar je nieuwsbrief. Die volgers zijn relaties waar je geen eigenaar van bent. Het algoritme bepaalt of ze je post te zien krijgen, en verandert het platform, dan ben je ze kwijt. Een nieuwsbrief komt aan in hun inbox, en die lijst is van jou.
+Een van de grootste uitdagingen voor een schrijver is om volgers op Instagram, TikTok of LinkedIn te laten overstappen naar je nieuwsbrief. Die volgers zijn relaties waar je geen eigenaar van bent. Het algoritme bepaalt of ze je post te zien krijgen, en verandert het platform, dan ben je ze kwijt. Je brieven komen aan in hun inbox, en die lijst met abonnees is van jou.
 
 Alleen schrijft een volger zich niet zomaar in. Daar is een reden voor nodig. Een goed getimed welkomstcadeau helpt daar enorm bij: iets wat mensen precies op dat moment goed kunnen gebruiken, en dat ze krijgen zodra ze zich inschrijven.
 
@@ -27,14 +27,14 @@ Achteraf zie ik vier redenen:
 
 ## Het voorbeeld: kerstrecepten van Monique van Loon
 
-Monique van Loon schrijft *[Mensen van het goede leven](https://moniquevanloon.lettership.com)*, een nieuwsbrief over eten, restaurants en wat het leven verder lekker maakt. In december 2026 maakte ze een e-book: *Kook dit met kerst (en alles komt goed)*, met haar beste tips en ruim dertig recepten om een eigen kerstmenu uit samen te stellen.
+Monique van Loon schrijft in haar publicatie *[Mensen van het goede leven](https://moniquevanloon.lettership.com)* brieven over eten, restaurants en wat het leven verder lekker maakt. In december 2026 maakte ze een e-book: *Kook dit met kerst (en alles komt goed)*, met haar beste tips en ruim dertig recepten om een eigen kerstmenu uit samen te stellen.
 
 ![De cover, de intro en een receptenpagina uit Kook dit met kerst van Monique van Loon](../../assets/playbooks/60-welkomstcadeau-ebook.jpg)
 
 Kerstmenu's bedenk je in de weken voor kerst, dus Monique begon op woensdag 9 december. Die dag zette ze de downloadlink in haar welkomstmail. Om 20.00 uur gingen twee dingen tegelijk de deur uit: de brief "Alvast een kerstcadeautje van mij, voor jou" aan haar bestaande lezers, en een kerstvideo op Instagram met een link om je in te schrijven.
 
 > [!example] Zo bracht Monique het
-> Ze presenteerde de pdf als een cadeau voor haar lezers, en stuurde de inhoud dus niet als gewone editie. Haar brief opende met: "Vandaag even geen reguliere mail, want ik heb een cadeautje voor je."
+> Ze presenteerde de pdf als een cadeau voor haar lezers, en stuurde de inhoud dus niet als een gewone brief. Haar brief opende met: "Vandaag even geen reguliere mail, want ik heb een cadeautje voor je."
 
 Alles speelde zich af op Lettership: de inschrijving, de welkomstmail met de downloadlink en de brief aan haar bestaande lezers. Ze had er geen ander programma voor nodig.
 
@@ -77,7 +77,7 @@ Deel overal de link naar je Lettership. Heb je een eigen site, zet daar dan het 
 
 ### 6. Stuur je bestaande lezers de link
 
-Wie al geabonneerd is, krijgt de welkomstmail niet. Stuur hun daarom een brief over je download, met een duidelijke link of een **[Knop](../brieven/#knop)** naar de pdf. Presenteer het als een cadeau, als dank dat ze meelezen. Een pdf geeft lezers dat gevoel meer dan dezelfde inhoud als gewone editie.
+Wie al geabonneerd is, krijgt de welkomstmail niet. Stuur hun daarom een brief over je download, met een duidelijke link of een **[Knop](../brieven/#knop)** naar de pdf. Presenteer het als een cadeau, als dank dat ze meelezen. Een pdf geeft lezers dat gevoel meer dan dezelfde inhoud in een gewone brief.
 
 Zo zag de brief van Monique eruit:
 
@@ -93,7 +93,7 @@ Die wijziging geldt alleen voor de [online versie](../brieven/#na-het-versturen-
 
 ### 8. Vertel erover
 
-- **In je eigen brieven.** Noem je cadeau tot het einde van de campagne kort in elke gewone editie. Ik deed dat in vier mails tussen 16 december en 2 januari.
+- **In je eigen brieven.** Noem je cadeau tot het einde van de campagne kort in elke gewone brief. Ik deed dat in vier brieven tussen 16 december en 2 januari.
 - **Op Instagram en andere kanalen.** Ik maakte korte video's, telkens over één vraag uit het werkblad, met de hand gefilmd: aan de keukentafel, in een café, bij iemand langs. Bij recepten werkt één gerecht per video. Zet in elke post de link naar je Lettership: zo worden volgers lezers.
 - **Met anderen.** Vraag mensen met een eigen publiek om mee te doen, bijvoorbeeld door een recept uit je pdf te maken en erover te posten. Of ruil vermeldingen met bevriende schrijvers: jij noemt hen, zij noemen jouw cadeau.
 - **Met één link en één beeld.** Zorg voor één korte link (naar je Lettership, niet naar de pdf) en één beeld, zoals de cover van je pdf, dat mensen makkelijk doorsturen.

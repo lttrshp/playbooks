@@ -1,10 +1,10 @@
 ---
 title: Growing with a welcome gift
-description: A well-timed welcome gift gives your social media followers a reason to subscribe to your newsletter. With Monique van Loon's Christmas campaign as the example.
+description: A well-timed welcome gift gives your social media followers a reason to subscribe to your publication. With Monique van Loon's Christmas campaign as the example.
 ---
 
 > [!tip] In short
-> - Your followers on social media are relationships you don't own. People who subscribe to your newsletter, you reach directly.
+> - Your followers on social media are relationships you don't own. People who subscribe to your publication, you reach directly.
 > - A **well-timed welcome gift** gives people a reason to take that step: something they can put to good use right at that moment, like Christmas recipes in December.
 > - The gift sits in your **[welcome email](../instellingen/mail/#welcome-email)**. Whoever subscribes gets it automatically.
 > - Share the link to your Lettership everywhere, or to a page of your own with the **[sign-up form](../instellingen/embed/)**. Never the download link itself.
@@ -12,7 +12,7 @@ description: A well-timed welcome gift gives your social media followers a reaso
 
 ## Why a welcome gift
 
-One of the biggest challenges for a writer is getting followers on Instagram, TikTok or LinkedIn to move over to your newsletter. Those followers are relationships you don't own. The algorithm decides whether they see your post, and if the platform changes, you lose them. A newsletter lands in their inbox, and that list is yours.
+One of the biggest challenges for a writer is getting followers on Instagram, TikTok or LinkedIn to move over to your newsletter. Those followers are relationships you don't own. The algorithm decides whether they see your post, and if the platform changes, you lose them. Your letters land in their inbox, and that list of subscribers is yours.
 
 But a follower doesn't subscribe just like that. They need a reason. A well-timed welcome gift helps enormously: something people can put to good use right at that moment, and that they get as soon as they subscribe.
 
@@ -27,14 +27,14 @@ Looking back, I see four reasons:
 
 ## The example: Monique van Loon's Christmas recipes
 
-Monique van Loon writes *[Mensen van het goede leven](https://moniquevanloon.lettership.com)* (People of the good life), a newsletter about food, restaurants and whatever else makes life delicious. In December 2026 she made an e-book: *Kook dit met kerst (en alles komt goed)* (Cook this at Christmas, and all will be well), with her best tips and more than thirty recipes to build your own Christmas menu from.
+In her publication *[Mensen van het goede leven](https://moniquevanloon.lettership.com)* (People of the good life), Monique van Loon writes letters about food, restaurants and whatever else makes life delicious. In December 2026 she made an e-book: *Kook dit met kerst (en alles komt goed)* (Cook this at Christmas, and all will be well), with her best tips and more than thirty recipes to build your own Christmas menu from.
 
 ![The cover, the introduction and a recipe page from Monique van Loon's Christmas e-book](../../../assets/playbooks/60-welkomstcadeau-ebook.jpg)
 
 People plan their Christmas menu in the weeks before Christmas, so Monique started on Wednesday 9 December. That day she put the download link in her welcome email. At 8 pm two things went out at the same time: the letter "An early Christmas gift from me, for you" to her existing readers, and a Christmas video on Instagram with a link to subscribe.
 
 > [!example] How Monique presented it
-> She presented the PDF as a gift for her readers, so she didn't send the content as a regular edition. Her letter opened with: "No regular email today, because I have a little gift for you."
+> She presented the PDF as a gift for her readers, so she didn't send the content as a regular letter. Her letter opened with: "No regular email today, because I have a little gift for you."
 
 Everything happened on Lettership: the subscription, the welcome email with the download link and the letter to her existing readers. She didn't need any other tool.
 
@@ -77,7 +77,7 @@ Share the link to your Lettership everywhere. If you have your own site, put the
 
 ### 6. Send your existing readers the link
 
-People who already subscribe don't get the welcome email. So send them a letter about your download, with a clear link or a **[Button](../brieven/#button)** to the PDF. Present it as a gift, as a thank-you for reading along. A PDF gives readers that feeling more than the same content as a regular edition.
+People who already subscribe don't get the welcome email. So send them a letter about your download, with a clear link or a **[Button](../brieven/#button)** to the PDF. Present it as a gift, as a thank-you for reading along. A PDF gives readers that feeling more than the same content as a regular letter.
 
 This is what Monique's letter looked like:
 
@@ -93,7 +93,7 @@ That change only applies to the [online version](../brieven/#after-sending-editi
 
 ### 8. Tell people about it
 
-- **In your own letters.** Mention your gift briefly in every regular edition until the end of the campaign. I did that in four emails between 16 December and 2 January.
+- **In your own letters.** Mention your gift briefly in every regular letter until the end of the campaign. I did that in four letters between 16 December and 2 January.
 - **On Instagram and other channels.** I made short videos, each about one question from the worksheet, filmed by hand: at the kitchen table, in a café, at a friend's place. For recipes, one dish per video works. Put the link to your Lettership in every post: that's how followers become readers.
 - **With others.** Ask people with an audience of their own to join in, for example by making a recipe from your PDF and posting about it. Or swap mentions with writers you're friendly with: you mention them, they mention your gift.
 - **With one link and one image.** Make sure you have one short link (to your Lettership, not to the PDF) and one image, like the cover of your PDF, that people can easily pass on.
