@@ -107,7 +107,7 @@ Die wijziging geldt alleen voor de [online versie](../brieven/#na-het-versturen-
 ## Na de campagne
 
 - Haal de downloadlink uit je welkomstmail, of laat hem staan als blijvend welkomstcadeau.
-- Kijk in je dashboard hoeveel abonnees je erbij kreeg, vergeleken met een gewone maand.
+- Kijk onder [Abonnees](../abonnees/) hoeveel abonnees je erbij kreeg, vergeleken met een gewone maand.
 - Kijk na een paar weken in je [Leescijfers](../leescijfers/) of de nieuwe lezers je brieven nog openen. Blijven ze, of kwamen ze alleen voor het cadeau?
 - Schrijf op wat werkte, dan kun je het volgend jaar herhalen.
 

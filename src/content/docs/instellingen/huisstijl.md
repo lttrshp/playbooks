@@ -27,7 +27,7 @@ Er zijn vier velden.
 
 ![Instellingen huisstijl social](../../../assets/playbooks/13-instellingen-huisstijl-social.jpg)
 
-Daaronder, bij **Sociale media**: je social links (X, Bluesky, Instagram en LinkedIn). Vul je gebruikersnaam in of plak de link naar je profiel. Ze staan helemaal onderaan elke mail en op je Lettership, zodat mensen je elders ook kunnen volgen. Ze leiden niet af van de aanmeldknop.
+Daaronder, bij **Sociale media**: je social links (X, Bluesky, Instagram, LinkedIn en Spotify). Vul je gebruikersnaam in of plak de link naar je profiel. Bij Spotify plak je de link naar een profiel, een artiestenpagina, een podcast of een playlist. Ze staan helemaal onderaan elke mail en op je Lettership, zodat mensen je elders ook kunnen volgen. Ze leiden niet af van de aanmeldknop.
 
 > [!tip] Inschrijvers boven volgers
 > Het allerbelangrijkste blijft dat mensen zich inschrijven, want in tegenstelling tot een volger op X, Instagram of LinkedIn ben je eigenaar van dat e-mailadres en kun je het meenemen naar elk ander platform.

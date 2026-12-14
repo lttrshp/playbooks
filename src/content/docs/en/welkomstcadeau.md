@@ -107,7 +107,7 @@ That change only applies to the [online version](../brieven/#after-sending-editi
 ## After the campaign
 
 - Remove the download link from your welcome email, or keep it as a permanent welcome gift.
-- Check in your dashboard how many subscribers you gained, compared with a regular month.
+- Check under [Subscribers](../abonnees/) how many subscribers you gained, compared with a regular month.
 - After a few weeks, check your [Reading stats](../leescijfers/) to see whether the new readers still open your letters. Do they stay, or did they only come for the gift?
 - Write down what worked, so you can repeat it next year.
 

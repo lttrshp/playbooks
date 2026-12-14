@@ -21,11 +21,13 @@ Na het lezen van deze gidsen weet je hoe je een brief verstuurt en hoe je van je
 
 ![Dashboard](../../assets/playbooks/01-dashboard.jpg)
 
-Je logt in via [lettership.com/writer](https://lettership.com/writer). Op het dashboard zie je hoeveel abonnees je hebt, en met **Bekijk je site** rechtsboven open je je eigen Lettership-pagina. Links in het menu staan de onderdelen, en voor elk onderdeel is er een gids:
+Je logt in via [lettership.com/writer](https://lettership.com/writer). Met **Bekijk je site** rechtsboven open je je eigen Lettership-pagina. Links in het menu staan de onderdelen, en voor elk onderdeel is er een gids:
 
-**[Brieven](brieven/)** zijn de edities van je publicatie. Op Lettership verstuur je brieven: je schrijft ze hier, verstuurt ze naar je abonnees en ze komen ook online te staan op je eigen Lettership-pagina.
+**[Brieven](brieven/)** zijn wat je op Lettership verstuurt: je schrijft ze hier, verstuurt ze naar je abonnees en ze komen ook online te staan op je eigen Lettership-pagina.
 
 **[Pagina's](paginas/)** zijn losse, vaste pagina's zoals een 'Over mij' of 'Contact'. Een pagina gaat niet als mail naar je abonnees en verschijnt ook niet tussen je brieven in het archief. Je gebruikt ze voor informatie met een langere houdbaarheidsdatum dan een losse brief. Ik heb bijvoorbeeld [een pagina](https://lettership.pfauth.com/over) waarop ik mezelf voorstel en uitleg waarom ik brieven schrijf.
+
+**[Abonnees](abonnees/)** is de lijst van iedereen die je brieven ontvangt. Je kunt hem doorzoeken, exporteren en zelf iemand toevoegen.
 
 **Instellingen** is waar je de inrichting van je Lettership regelt. Elk tabblad heeft een eigen gids: [Profiel](instellingen/profiel/), [Huisstijl](instellingen/huisstijl/), [Vormgeving](instellingen/vormgeving/), [Mail](instellingen/mail/) en [Embed](instellingen/embed/).
 
@@ -37,7 +39,7 @@ Je logt in via [lettership.com/writer](https://lettership.com/writer). Op het da
 
 ## Wat mis je nog?
 
-Lettership is gloednieuw en we zijn druk aan het bouwen. Een paar dingen waar je collega-auteurs naar vragen en die nog komen: een overzicht van je abonnees in het dashboard (het aantal zie je er al), reacties van lezers onder je brieven en een MCP. Zodra iets erbij komt, vul ik deze gidsen aan.
+Lettership is gloednieuw en we zijn druk aan het bouwen. Een paar dingen waar je collega-auteurs naar vragen en die nog komen: reacties van lezers onder je brieven en een MCP. Zodra iets erbij komt, vul ik deze gidsen aan.
 
 Mis je iets, of zou je graag een bepaalde functie op de site zien? Laat het [mij](mailto:ernst-jan@lettership.com) en Aydın ([aydin@lettership.com](mailto:aydin@lettership.com)) weten.
 

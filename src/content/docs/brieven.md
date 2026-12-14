@@ -3,7 +3,7 @@ title: Brieven
 description: Een brief schrijven, opmaken en versturen.
 ---
 
-Brieven zijn de edities van je publicatie. Je schrijft ze in het dashboard en **verstuurt ze als mail** naar je abonnees. Daarnaast komen ze online te staan op je eigen Lettership-pagina, in je archief.
+Je schrijft je brieven in het dashboard en **verstuurt ze als mail** naar je abonnees. Daarnaast komen ze online te staan op je eigen Lettership-pagina, in je archief.
 
 > [!tip] In het kort
 > - De **titel** is je onderwerpregel: het belangrijkste regeltje tekst van je hele brief.
@@ -17,7 +17,9 @@ Brieven zijn de edities van je publicatie. Je schrijft ze in het dashboard en **
 
 Ga naar **Brieven**. Het overzicht opent op het tabblad **Live**, met je gepubliceerde brieven. Je concepten en ingeplande brieven staan onder **Concepten** en **Ingepland**, en onder **Alles** vind je alles bij elkaar.
 
-Achter elke brief staan de knoppen **Openen** (om hem te bewerken), **Bekijken** (zo staat hij op je site) en **Leescijfers**.
+Achter elke brief staan drie puntjes. Daaronder vind je **Openen** (om hem te bewerken), **Dupliceren**, **Bekijken** (zo staat hij op je site), **Leescijfers** en **Verwijderen**.
+
+**Dupliceren** maakt een kopie van je brief als nieuw concept, met "(kopie)" voor de titel, en opent die meteen in de editor. De titel, de ondertitel, de tekst en de omslagafbeelding gaan mee. De publicatiedatum, het webadres, de leescijfers en de likes niet. Er wordt niets verstuurd. Handig als je brieven een vaste opzet hebben.
 
 ## De editor
 
@@ -30,7 +32,7 @@ Boven je tekst staat de werkbalk. Van links naar rechts:
 - **Ongedaan maken** en **Opnieuw**;
 - **Stijl**: normale tekst, kop, subkop of codeblok, en links uitlijnen, centreren of rechts uitlijnen;
 - vet, cursief, onderstrepen en doorhalen;
-- **Link** en **Voetnoot**;
+- **Link** (of Cmd/Ctrl+K) en **Voetnoot**;
 - opsommingstekens, een genummerde lijst en een citaatblok;
 - **Afbeelding toevoegen**;
 - **Invoegen**: alles wat je verder in je brief kunt zetten.
@@ -50,7 +52,7 @@ De ondertitel is in veel mailprogramma's zichtbaar na het onderwerp. Daar licht 
 
 - **Maak de tekst scanbaar** met koppen en lijsten, want mensen lezen vlot in hun inbox.
 - **Spreek lezers direct aan**, alsof je ze een goed verhaal vertelt in de kroeg.
-- **Als je iets niet weet, vraag het ze.** Vrijwel altijd krijg je antwoord. Zegt iemand iets waardevols? Bedank diegene dan bij naam in de volgende editie.
+- **Als je iets niet weet, vraag het ze.** Vrijwel altijd krijg je antwoord. Zegt iemand iets waardevols? Bedank diegene dan bij naam in je volgende brief.
 
 ## Blokken die je publicatie laten groeien
 
@@ -69,7 +71,7 @@ Wil je die tekst later aanpassen? Kies dan opnieuw **Invoegen › Abonneerblok**
 > [!note] Alleen in de webversie
 > Het Abonneerblok is alleen te zien in de webversie van je brief, voor lezers die nog niet geabonneerd zijn. In de mail staat het niet, en een abonnee die op je site is ingelogd ziet het ook niet.
 
-Zo opent mijn septembereditie op de site:
+Zo opent mijn brief van september op de site:
 
 ![Abonneerblok op de site](../../assets/playbooks/38b-subscribe-cta-op-site.jpg)
 
@@ -114,7 +116,7 @@ Klik op **Opslaan** om je keuzes te bewaren.
 
 ![Publiceren paneel](../../assets/playbooks/34-publiceren-paneel.jpg)
 
-Klaar met een eerste versie? Klik op **Doorgaan**. Die knop verstuurt nog niets. Het opent een scherm met je mail precies zoals je lezers hem krijgen, met bovenaan hoeveel abonnees hem gaan ontvangen. Er gaat pas iets uit als je in dat scherm op **Publiceren** klikt.
+Klaar met een eerste versie? Klik op **Doorgaan**. Die knop verstuurt nog niets. Het opent een scherm met je mail precies zoals je lezers hem krijgen, met bovenaan hoeveel abonnees hem gaan ontvangen. Er gaat pas iets uit als je in dat scherm op **Versturen** klikt.
 
 ![Publiceren testmail inplannen](../../assets/playbooks/35-publiceren-testmail-inplannen.jpg)
 
@@ -122,7 +124,7 @@ Onder de voorvertoning staat de knop **Testmail versturen**, en daaronder kies j
 
 ### Testmail versturen
 
-Stuurt de editie naar jezelf, met [Test] voor het onderwerp. **Ik doe dit bij elke brief:**
+Stuurt de brief naar jezelf, met [Test] voor het onderwerp. **Ik doe dit bij elke brief:**
 
 - Ik klik op alle linkjes.
 - Ik kijk of het onderwerp goed overkomt en niet te lang is.
@@ -134,10 +136,10 @@ Stuurt de editie naar jezelf, met [Test] voor het onderwerp. **Ik doe dit bij el
 - **Alleen op de website:** zet de brief op je site en in de app, zonder dat er een mail uitgaat. Je kiest zelf de datum waaronder hij verschijnt: vandaag of een eerdere dag. Handig als je oudere stukken aan je archief wilt toevoegen.
 - **Inplannen:** mailt de brief op het moment dat je kiest. Het veld voor dag en tijd verschijnt zodra je deze optie aanklikt.
 
-Daarna klik je op **Publiceren**.
+De knop onderaan volgt je keuze: **Versturen** bij Nu versturen, **Publiceren** bij Alleen op de website en **Inplannen** bij Inplannen. Klik erop om je keuze te bevestigen.
 
 > [!caution] Controleer het tijdstip
-> Kies je **Inplannen**, kijk dan altijd of de dag en tijd kloppen voordat je op Publiceren klikt.
+> Kies je **Inplannen**, kijk dan altijd of de dag en tijd kloppen voordat je op de knop **Inplannen** klikt.
 
 ### Een vast ritme
 
@@ -147,15 +149,15 @@ Met **Inplannen** verstuur je op een vaste dag en tijd. **Kies een vast ritme da
 - **Om de week** kan ook, als je wekelijks niet redt.
 - **Maandelijks** kan ook. Eén van mijn publicaties is maandelijks, omdat ik het belangrijker vind dat het haalbaar is voor mij dan dat lezers elke week van me horen.
 
-Zo'n ritme is ook een stok achter de deur voor jezelf. Incidentele brieven zijn prima, maar dan komt het allemaal op je discipline aan, en je lezers weten niet wat ze kunnen verwachten. **Het gaat om de som van je brieven, niet om losstaande edities.**
+Zo'n ritme is ook een stok achter de deur voor jezelf. Incidentele brieven zijn prima, maar dan komt het allemaal op je discipline aan, en je lezers weten niet wat ze kunnen verwachten. **Het gaat om de som van je brieven, niet om één losse brief.**
 
 > [!note] Je mails gaan geleidelijk uit
-> Na het versturen gaan je mails geleidelijk uit, zoals bij elke provider. Bij een grote lijst kan dat even duren, en bij je eerste editie na een verhuizing gaat het extra voorzichtig, omdat we onze verzendreputatie beschermen.
+> Na het versturen gaan je mails geleidelijk uit, zoals bij elke provider. Bij een grote lijst kan dat even duren, en bij je eerste brief na een verhuizing gaat het extra voorzichtig, omdat we onze verzendreputatie beschermen.
 
 Na het versturen zie je in de [Leescijfers](../leescijfers/) hoe je brief gelezen is.
 
 ## Na het versturen: aanpassen of offline halen
 
-Een brief die al verzonden is, kun je nog openen en aanpassen. Die wijzigingen gelden alleen voor de online versie; de mail is al weg.
+Een brief die al verzonden is, kun je nog openen en aanpassen. Ben je ingelogd, dan staat er op de brief op je site ook een bewerkknop, die hem direct in de editor opent. Die wijzigingen gelden alleen voor de online versie; de mail is al weg.
 
 Wil je een brief van je site halen? Open hem en klik op **Offline halen**. Hij verdwijnt dan van je site, uit je archief en uit de app, maar je leescijfers blijven bewaard. In het overzicht blijft hij onder **Live** staan, met het label **Offline**. Met **Weer online zetten** staat hij weer op hetzelfde webadres.

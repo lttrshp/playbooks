@@ -1,15 +1,15 @@
 ---
 title: Mail
-description: De vaste teksten rond elke editie, de welkomstmail en de bevestigingsmail.
+description: De vaste teksten rond elke brief, de welkomstmail en de bevestigingsmail.
 ---
 
 > [!tip] In het kort
 > - De **afzendernaam** is de naam die lezers in hun inbox zien. Standaard is dat de naam van je publicatie.
-> - De **openingstekst** stelt je elke editie opnieuw voor en linkt naar je Lettership.
+> - De **openingstekst** stelt je in elke brief opnieuw voor en linkt naar je Lettership.
 > - Een **postadres** is wettelijk verplicht. Vul je niets in, dan tonen we dat van Lettership.
 > - Onder **Waardering** zet je likes aan en schrijf je de zin waarmee je lezers om een like vraagt.
 > - De **bevestigingsmail**: kort en doelgericht.
-> - De **welkomstmail** is je belangrijkste editie: één keer goed maken, daarna helpt hij elke nieuwe lezer.
+> - De **welkomstmail** is je belangrijkste mail: één keer goed maken, daarna helpt hij elke nieuwe lezer.
 
 Ga naar **Instellingen › Mail**. Oké, dit is een belangrijk scherm. Hier staan de teksten die om elke brief heen staan, en de twee mails die elke nieuwe lezer als eerste krijgt.
 
@@ -24,7 +24,7 @@ Bovenaan staat het veld **Afzendernaam**: de naam die lezers als afzender in hun
 
 ## Openingstekst
 
-Het klinkt gek, maar je moet er bij elke brief vanuit gaan dat **mensen vergeten zijn dat ze zich voor je hebben ingeschreven**. Zeker als ze je via een aanbeveling zijn gaan volgen. De openingstekst helpt daarbij: daar stel je jezelf elke keer opnieuw voor, boven de titel van je editie. Wie je ook alweer bent en wat je doet.
+Het klinkt gek, maar je moet er bij elke brief vanuit gaan dat **mensen vergeten zijn dat ze zich voor je hebben ingeschreven**. Zeker als ze je via een aanbeveling zijn gaan volgen. De openingstekst helpt daarbij: daar stel je jezelf elke keer opnieuw voor, boven de titel van je brief. Wie je ook alweer bent en wat je doet.
 
 **Zet er ook een link in naar je Lettership**, zodat mensen zich daar kunnen inschrijven. Je lezers gaan goede brieven doorsturen, en als hun vrienden die mail openen, zien ze meteen waar ze zich ook kunnen abonneren.
 
@@ -33,8 +33,8 @@ Het klinkt gek, maar je moet er bij elke brief vanuit gaan dat **mensen vergeten
 
 ## Locatie, publicatiemaand en afsluiting
 
-- **Locatie en publicatiemaand:** boven elke editie kun je een locatie laten tonen (bij mij bijvoorbeeld "Amsterdam") en de maand van verzending. Laat leeg als je het niet wilt.
-- **Afsluiting:** een vaste groet onderaan elke editie. Bij mij: "Tot de volgende keer, Ernst-Jan Pfauth". Laat leeg om weg te laten.
+- **Locatie en publicatiemaand:** boven elke brief kun je een locatie laten tonen (bij mij bijvoorbeeld "Amsterdam") en de maand van verzending. Laat leeg als je het niet wilt.
+- **Afsluiting:** een vaste groet onderaan elke brief. Bij mij: "Tot de volgende keer, Ernst-Jan Pfauth". Laat leeg om weg te laten.
 
 ## Postadres
 
@@ -69,21 +69,21 @@ Je kunt onze standaardtekst gebruiken, maar je mag ook je eigen woorden kiezen, 
 
 ![Instellingen mail welkomstmail](../../../assets/playbooks/20-instellingen-mail-welkomstmail.jpg)
 
-**Je welkomstmail is je belangrijkste editie.** Mensen hebben zich net ingeschreven en staan helemaal open om meer van je te horen. Gebruik deze mail dus om:
+**Je welkomstmail is je belangrijkste mail.** Mensen hebben zich net ingeschreven en staan helemaal open om meer van je te horen. Gebruik deze mail dus om:
 
 - jezelf en je publicatie nog wat uitgebreider voor te stellen;
 - te benadrukken wat zij eraan gaan hebben;
-- alvast wat van je beste werk te delen: edities waar je trots op bent, of een boek dat je hebt geschreven.
+- alvast wat van je beste werk te delen: brieven waar je trots op bent, of een boek dat je hebt geschreven.
 
 Zo kunnen ze meteen iets van je lezen en versterk je de prille band die net begonnen is. Het is iets wat je één keer maakt en dat daarna elke nieuwe lezer helpt.
 
 > [!example] Zo doe ik het
-> Mijn welkomstmail heet "Welkom, hier zijn je 10 eerste tips" en bevat tien aanbevelingen uit oude edities. Ook vraag ik mensen om even kort te mailen waarom ze zich hebben ingeschreven voor mijn publicatie. Dat vind ik leerzaam.
+> Mijn welkomstmail heet "Welkom, hier zijn je 10 eerste tips" en bevat tien aanbevelingen uit oude brieven. Ook vraag ik mensen om even kort te mailen waarom ze zich hebben ingeschreven voor mijn publicatie. Dat vind ik leerzaam.
 
 Zo stel je hem in:
 
 1. Zet de schakelaar aan.
-2. Kies een onderwerp. Dat staat ook als **titel bovenaan de mail, met jouw naam eronder**, net als bij je gewone edities. Kies dus een onderwerp dat ook als kop werkt.
+2. Kies een onderwerp. Dat staat ook als **titel bovenaan de mail, met jouw naam eronder**, net als bij je gewone brieven. Kies dus een onderwerp dat ook als kop werkt.
 3. Schrijf de inhoud in dezelfde editor als je brieven.
 
 > [!tip] Kom je van een ander platform?

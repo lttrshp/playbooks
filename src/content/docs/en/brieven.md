@@ -3,7 +3,7 @@ title: Letters
 description: Writing, formatting and sending a letter.
 ---
 
-Letters are the editions of your publication. You write them in the dashboard and **send them as an email** to your subscribers. They also appear online on your own Lettership page, in your archive.
+You write your letters in the dashboard and **send them as an email** to your subscribers. They also appear online on your own Lettership page, in your archive.
 
 > [!tip] In short
 > - The **title** is your subject line: the most important line of text in your entire letter.
@@ -17,7 +17,9 @@ Letters are the editions of your publication. You write them in the dashboard an
 
 Go to **Letters**. The overview opens on the **Live** tab, with your published letters. Your drafts and scheduled letters are under **Drafts** and **Scheduled**, and **All** shows everything together.
 
-Next to every letter are the buttons **Open** (to edit it), **View** (how it looks on your site) and **How it did**.
+Next to every letter are three dots. Under them you'll find **Open** (to edit it), **Duplicate**, **View** (how it looks on your site), **How it did** and **Delete**.
+
+**Duplicate** makes a copy of your letter as a new draft, with "(copy)" in front of the title, and opens it in the editor straight away. The title, the subtitle, the text and the cover image come along. The publish date, the web address, the reading stats and the likes don't. Nothing is sent. Handy if your letters follow a fixed format.
 
 ## The editor
 
@@ -30,7 +32,7 @@ Above your text is the toolbar. From left to right:
 - **Undo** and **Redo**;
 - **Style**: normal text, heading, subheading or code block, and align left, centre or align right;
 - bold, italic, underline and strikethrough;
-- **Link** and **Footnote**;
+- **Link** (or Cmd/Ctrl+K) and **Footnote**;
 - a bulleted list, a numbered list and a quote;
 - **Image**;
 - **Insert**: everything else you can put in your letter.
@@ -50,7 +52,7 @@ The subtitle is visible after the subject in many email clients. Use it to expla
 
 - **Make it scannable** with headings and lists, because people read quickly in their inbox.
 - **Address readers directly**, as if you're telling them a good story in the pub.
-- **If you don't know something, ask them.** You'll almost always get an answer. Did someone say something valuable? Thank them by name in the next edition.
+- **If you don't know something, ask them.** You'll almost always get an answer. Did someone say something valuable? Thank them by name in your next letter.
 
 ## Blocks that help your publication grow
 
@@ -69,7 +71,7 @@ Want to change that text later? Choose **Insert › Subscribe form** again. If y
 > [!note] Web version only
 > The Subscribe form is only shown in the web version of your letter, to readers who aren't subscribed yet. It isn't in the email, and a subscriber who is signed in on your site doesn't see it either.
 
-This is how my September edition opens on the site:
+This is how my September letter opens on the site:
 
 ![Subscribe form on the site](../../../assets/playbooks/38b-subscribe-cta-op-site.jpg)
 
@@ -114,7 +116,7 @@ Click **Save** to keep your choices.
 
 ![Publish panel](../../../assets/playbooks/en/34-publiceren-paneel.jpg)
 
-Done with a first version? Click **Continue**. That button doesn't send anything yet. It opens a screen with your email exactly as your readers will get it, with at the top how many subscribers will receive it. Nothing goes out until you click **Publish** in that screen.
+Done with a first version? Click **Continue**. That button doesn't send anything yet. It opens a screen with your email exactly as your readers will get it, with at the top how many subscribers will receive it. Nothing goes out until you click **Send** in that screen.
 
 ![Publish, test email and scheduling](../../../assets/playbooks/en/35-publiceren-testmail-inplannen.jpg)
 
@@ -122,7 +124,7 @@ Below the preview is the **Send test email** button, and below that you choose h
 
 ### Send test email
 
-Sends the edition to yourself, with [Test] in front of the subject. **I do this with every letter:**
+Sends the letter to yourself, with [Test] in front of the subject. **I do this with every letter:**
 
 - I click all the links.
 - I check whether the subject comes across well and isn't too long.
@@ -134,10 +136,10 @@ Sends the edition to yourself, with [Test] in front of the subject. **I do this 
 - **Website only:** puts the letter on your site and in the app, without an email going out. You choose the date it appears under: today or an earlier day. Handy if you want to add older pieces to your archive.
 - **Schedule:** emails the letter at the time you choose. The field for day and time appears as soon as you select this option.
 
-Then click **Publish**.
+The button at the bottom follows your choice: **Send** for Send now, **Publish** for Website only and **Schedule** for Schedule. Click it to confirm.
 
 > [!caution] Check the time
-> If you choose **Schedule**, always check that the day and time are right before you click Publish.
+> If you choose **Schedule**, always check that the day and time are right before you click the **Schedule** button.
 
 ### A fixed rhythm
 
@@ -147,15 +149,15 @@ Then click **Publish**.
 - **Every other week** works too, if you can't manage weekly.
 - **Monthly** works as well. One of my publications is monthly, because I think it's more important that it's doable for me than that readers hear from me every week.
 
-Such a rhythm also keeps you honest. Occasional letters are fine, but then it all comes down to your discipline, and your readers don't know what to expect. **It's the sum of your letters that counts, not the individual editions.**
+Such a rhythm also keeps you honest. Occasional letters are fine, but then it all comes down to your discipline, and your readers don't know what to expect. **It's the sum of your letters that counts, not any single letter.**
 
 > [!note] Your emails go out gradually
-> After sending, your emails go out gradually, as with every provider. With a large list that can take a while, and with your first edition after a move it goes extra carefully, because we protect our sending reputation.
+> After sending, your emails go out gradually, as with every provider. With a large list that can take a while, and with your first letter after a move it goes extra carefully, because we protect our sending reputation.
 
 After sending, the [Reading stats](../leescijfers/) show how your letter was read.
 
 ## After sending: editing or taking offline
 
-You can still open and edit a letter that has already been sent. Those changes only apply to the online version; the email has already gone out.
+You can still open and edit a letter that has already been sent. When you're signed in, the letter on your site also shows an edit button that opens it in the editor. Those changes only apply to the online version; the email has already gone out.
 
 Want to take a letter off your site? Open it and click **Take offline**. It then disappears from your site, your archive and the app, but your reading stats are kept. In the overview it stays under **Live**, marked **Offline**. **Put back online** returns it to the same web address.

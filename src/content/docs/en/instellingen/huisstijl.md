@@ -27,7 +27,7 @@ There are four fields.
 
 ![Settings, branding, social links](../../../../assets/playbooks/en/13-instellingen-huisstijl-social.jpg)
 
-Below that, under **Social media**: your social links (X, Bluesky, Instagram and LinkedIn). Enter your username or paste the link to your profile. They appear at the very bottom of every email and on your Lettership, so people can follow you elsewhere too. They don't distract from the subscribe button.
+Below that, under **Social media**: your social links (X, Bluesky, Instagram, LinkedIn and Spotify). Enter your username or paste the link to your profile. For Spotify, paste the link to a profile, an artist page, a podcast or a playlist. They appear at the very bottom of every email and on your Lettership, so people can follow you elsewhere too. They don't distract from the subscribe button.
 
 > [!tip] Subscribers over followers
 > The most important thing remains that people subscribe, because unlike a follower on X, Instagram or LinkedIn, you own that email address and can take it to any other platform.

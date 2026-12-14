@@ -69,6 +69,7 @@ export default defineConfig({
         { slug: 'leescijfers' },
         { slug: 'likes' },
         { slug: 'paginas' },
+        { slug: 'abonnees' },
         {
           label: 'Je Lettership laten groeien',
           translations: { en: 'Growing your Lettership' },

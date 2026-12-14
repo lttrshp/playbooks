@@ -21,11 +21,13 @@ After reading these guides you'll know how to send a letter and how to make your
 
 ![Dashboard](../../../assets/playbooks/en/01-dashboard.jpg)
 
-You log in at [lettership.com/writer](https://lettership.com/writer). The dashboard shows how many subscribers you have, and **Visit your site** at the top right opens your own Lettership page. The menu on the left lists the sections, and each section has its own guide:
+You log in at [lettership.com/writer](https://lettership.com/writer). **Visit your site** at the top right opens your own Lettership page. The menu on the left lists the sections, and each section has its own guide:
 
-**[Letters](brieven/)** are the editions of your publication. On Lettership you send letters: you write them here, send them to your subscribers and they also appear online on your own Lettership page.
+**[Letters](brieven/)** are what you send on Lettership: you write them here, send them to your subscribers and they also appear online on your own Lettership page.
 
 **[Pages](paginas/)** are standalone, fixed pages such as an 'About me' or 'Contact'. A page is not emailed to your subscribers and doesn't appear among your letters in the archive. You use them for information with a longer shelf life than a single letter. I have [a page](https://lettership.pfauth.com/over), for example, where I introduce myself and explain why I write letters.
+
+**[Subscribers](abonnees/)** is the list of everyone who receives your letters. You can search it, export it and add someone yourself.
 
 **Settings** is where you arrange how your Lettership looks and behaves. Each tab has its own guide: [Profile](instellingen/profiel/), [Branding](instellingen/huisstijl/), [Design](instellingen/vormgeving/), [Mail](instellingen/mail/) and [Embed](instellingen/embed/).
 
@@ -37,7 +39,7 @@ You log in at [lettership.com/writer](https://lettership.com/writer). The dashbo
 
 ## What are you missing?
 
-Lettership is brand new and we're busy building. A few things your fellow writers ask about that are still to come: an overview of your subscribers in the dashboard (the number is already there), reader comments under your letters, and an MCP. As soon as something lands, I'll add it to these guides.
+Lettership is brand new and we're busy building. A few things your fellow writers ask about that are still to come: reader comments under your letters and an MCP. As soon as something lands, I'll add it to these guides.
 
 Missing something, or would you like to see a particular feature on the site? Let [me](mailto:ernst-jan@lettership.com) and Aydın ([aydin@lettership.com](mailto:aydin@lettership.com)) know.
 

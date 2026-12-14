@@ -15,4 +15,4 @@ Every sent letter has a **How it did** button in the overview. The same button s
 > [!caution] The open rate is an upper limit
 > Some email apps open messages automatically, so the real number is likely a bit lower. Your dashboard says so too, right under the percentage.
 
-My experience: your audience has fixed habits, and those numbers don't vary much from edition to edition. **The click list is the most interesting**; that's where you see what your readers really respond to. The rest I hardly ever look at, for fear of writing to please my audience.
+My experience: your audience has fixed habits, and those numbers don't vary much from letter to letter. **The click list is the most interesting**; that's where you see what your readers really respond to. The rest I hardly ever look at, for fear of writing to please my audience.
